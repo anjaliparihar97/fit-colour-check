@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="popup">
+  <header class="bar">
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>Fit &amp; Colour Check</h1>
+    <button id="openOptions" class="link" title="Profile &amp; settings">⚙ Profile</button>
+  </header>
+
+  <div id="status" class="status">Reading this page…</div>
+
+  <section id="product" class="card hidden">
+    <div class="product-row">
+      <img id="productImg" alt="">
+      <div>
+        <div id="productName" class="product-name"></div>
+        <div id="productMeta" class="muted"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sizeCard" class="card hidden">
+    <h2>Size</h2>
+    <div id="sizeBody"></div>
+  </section>
+
+  <section id="colourCard" class="card hidden">
+    <h2>Colour</h2>
+    <div id="colourBody"></div>
+  </section>
+
+  <section id="tryonCard" class="card hidden">
+    <h2>Try-on preview <span class="badge">beta</span></h2>
+    <p class="muted small">Sends your saved photo and the product image to a public open-source model (IDM-VTON). Can take ~30–90 s. Nothing is stored.</p>
+    <button id="tryonBtn" class="primary">Show me wearing it</button>
+    <div id="tryonBody"></div>
+  </section>
+
+  <footer class="muted small">Your profile stays on this device. <a href="#" id="openOptions2">Edit profile</a></footer>
+
+  <script src="../common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
